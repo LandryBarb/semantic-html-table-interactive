@@ -1,0 +1,16 @@
+// Define a z-index scale for consistent layering
+$z-index-scale: (
+  dropdown: 1000,
+  sticky: 1020,
+  fixed: 1030,
+  modal-backdrop: 1040,
+  modal: 1050,
+  popover: 1060,
+  tooltip: 1070
+);
+
+@each $name, $value in $z-index-scale {
+  .z-#{$name} {
+    z-index: $value !important;
+  }
+}

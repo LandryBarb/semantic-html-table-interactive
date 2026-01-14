@@ -1,0 +1,18 @@
+{
+  "name": "semantic-html-scss-ts-template",
+  "version": "1.0.0",
+  "description": "A reusable template for semantic HTML markup with SCSS styling and TypeScript",
+  "scripts": {
+    "build:css": "sass --no-source-map src/scss/main.scss dist/css/main.css",
+    "watch:css": "sass --watch src/scss/main.scss:dist/css/main.css",
+    "build:ts": "tsc",
+    "watch:ts": "tsc --watch",
+    "build": "npm run build:css && npm run build:ts",
+    "watch": "npm-run-all --parallel watch:css watch:ts"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5",
+    "sass": "^1.97.2",
+    "typescript": "^5.4.0"
+  }
+}

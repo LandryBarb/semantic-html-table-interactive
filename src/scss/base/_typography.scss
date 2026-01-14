@@ -1,0 +1,24 @@
+@use 'sass:map';
+@use '../abstracts' as abs;
+
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  margin-bottom: abs.$spacing-unit;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: map.get(abs.$font-sizes, h1);
+}
+h2 {
+  font-size: map.get(abs.$font-sizes, h2);
+}
+h3 {
+  font-size: map.get(abs.$font-sizes, h3);
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: abs.$spacing-unit;
+  font-size: map.get(abs.$font-sizes, base);
+}

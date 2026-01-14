@@ -1,0 +1,15 @@
+@use '../abstracts' as abs;
+@use 'sass:map';
+@use 'sass:color';
+
+@each $name, $theme-map in abs.$themes {
+  .theme-#{$name} {
+    --color-primary: #{map.get($theme-map, primary)};
+    --color-primary-hover: #{color.mix(map.get($theme-map, primary), #000, 10%)};
+    --color-secondary: #{map.get($theme-map, secondary)};
+    --color-secondary-hover: #{color.mix(map.get($theme-map, secondary), #000, 10%)};
+    --color-background: #{map.get($theme-map, background)};
+    --color-surface: #{map.get($theme-map, surface)};
+    --color-text: #{map.get($theme-map, text)};
+  }
+}

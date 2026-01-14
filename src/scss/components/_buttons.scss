@@ -1,0 +1,32 @@
+@use 'sass:map';
+@use '../abstracts' as abs;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: abs.$spacing-unit;
+  padding: abs.$spacing-unit abs.$spacing-unit * 2;
+  border: none;
+  border-radius: abs.$border-radius;
+  font-size: map.get(abs.$font-sizes, base);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  &--primary {
+    background-color: var(--color-primary);
+    color: var(--color-text);
+
+    &:hover {
+      background-color: var(--color-primary-hover);
+    }
+  }
+
+  &--secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-text);
+
+    &:hover {
+      background-color: var(--color-secondary-hover);
+    }
+  }
+}

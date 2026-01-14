@@ -1,0 +1,7 @@
+@use 'sass:map';
+@use '../abstracts/variables' as vars;
+
+// Retrieve a value from the current theme
+@function theme($key) {
+  @return map.get(map.get(vars.$themes, vars.$current-theme), $key);
+}

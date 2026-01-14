@@ -1,0 +1,35 @@
+@use 'sass:map';
+@use 'sass:color';
+
+// Spacing scale and border radius
+$spacing-unit: 8px;
+$border-radius: 4px;
+
+// Font sizes map
+$font-sizes: (
+  base: 1rem,
+  h1: 2rem,
+  h2: 1.5rem,
+  h3: 1.25rem
+);
+
+// Theme color maps; define multiple palettes
+$themes: (
+  light: (
+    primary: #007bff,
+    secondary: #6c757d,
+    background: #ffffff,
+    surface: #f8f9fa,
+    text: #212529
+  ),
+  dark: (
+    primary: #66b2ff,
+    secondary: #aaaaaa,
+    background: #121212,
+    surface: #1e1e1e,
+    text: #f8f9fa
+  )
+);
+
+// Default theme
+$current-theme: light !default;

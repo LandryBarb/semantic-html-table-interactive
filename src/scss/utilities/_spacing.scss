@@ -1,0 +1,15 @@
+@use '../abstracts' as abs;
+
+@for $i from 0 through 5 {
+  .m-#{$i} { margin: $i * abs.$spacing-unit !important; }
+  .mt-#{$i} { margin-top: $i * abs.$spacing-unit !important; }
+  .mb-#{$i} { margin-bottom: $i * abs.$spacing-unit !important; }
+  .ml-#{$i} { margin-left: $i * abs.$spacing-unit !important; }
+  .mr-#{$i} { margin-right: $i * abs.$spacing-unit !important; }
+
+  .p-#{$i} { padding: $i * abs.$spacing-unit !important; }
+  .pt-#{$i} { padding-top: $i * abs.$spacing-unit !important; }
+  .pb-#{$i} { padding-bottom: $i * abs.$spacing-unit !important; }
+  .pl-#{$i} { padding-left: $i * abs.$spacing-unit !important; }
+  .pr-#{$i} { padding-right: $i * abs.$spacing-unit !important; }
+}

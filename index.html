@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Semantic HTML + SCSS + TypeScript Template</title>
+  <!-- Link compiled CSS -->
+  <link rel="stylesheet" href="dist/css/main.css">
+</head>
+<body class="theme-light">
+  <!-- Header with navigation using semantic elements -->
+  <header class="site-header">
+    <nav class="navigation">
+      <ul class="nav-list">
+        <li class="nav-item"><a href="#home">Home</a></li>
+        <li class="nav-item"><a href="#about">About</a></li>
+      </ul>
+    </nav>
+    <!-- Theme toggle button styled via SCSS -->
+    <button id="themeToggle" class="button button--secondary">Toggle theme</button>
+  </header>
+
+  <!-- Main content area using semantic sections -->
+  <main class="main-content">
+    <section id="home">
+      <div class="container">
+<table>
+    <caption>2026 Entertainment Industry Event Schedule</caption>
+    <thead>
+      <tr>
+        <th scope="col">Event</th>
+        <th scope="col">Category</th>
+        <th scope="col">Date</th>
+        <th scope="col">Location</th>
+        <th scope="col">Accessibility&nbsp;Features</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Film Premiere: Sunrise Boulevard</th>
+        <td>Movie</td>
+        <td>February&nbsp;10,&nbsp;2026</td>
+        <td>Los&nbsp;Angeles,&nbsp;CA</td>
+        <td>Audio description, closed captions, wheelchair‑accessible seating</td>
+      </tr>
+      <tr>
+        <th scope="row">Concert: Jazz in the Park</th>
+        <td>Music</td>
+        <td>March&nbsp;15,&nbsp;2026</td>
+        <td>San&nbsp;Francisco,&nbsp;CA</td>
+        <td>Assistive listening devices, ASL interpreter, accessible restrooms</td>
+      </tr>
+      <tr>
+        <th scope="row">Play: Hamlet Revived</th>
+        <td>Theater</td>
+        <td>April&nbsp;2,&nbsp;2026</td>
+        <td>New&nbsp;York&nbsp;City,&nbsp;NY</td>
+        <td>Captioned performances, tactile tours, accessible seating</td>
+      </tr>
+      <tr>
+        <th scope="row">Festival: Spring Arts Fair</th>
+        <td>Arts</td>
+        <td>May&nbsp;20,&nbsp;2026</td>
+        <td>Austin,&nbsp;TX</td>
+        <td>Wheelchair‑accessible pathways, information in Braille, service animal relief areas</td>
+      </tr>
+      <tr>
+        <th scope="row">Streaming Release: Space Chronicles</th>
+        <td>Television</td>
+        <td>June&nbsp;1,&nbsp;2026</td>
+        <td>Online platform</td>
+        <td>Closed captions, audio description, keyboard‑navigable controls</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="4">Number of events</td>
+        <td>5</td>
+      </tr>
+    </tfoot>
+  </table>
+      </div>
+
+    </section>
+    <article id="about">
+      <h2>Why Semantic HTML?</h2>
+      <p>Using correct HTML elements improves accessibility, SEO and maintainability.</p>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 My Project</p>
+  </footer>
+
+  <!-- Include compiled JavaScript -->
+  <script type="module" src="dist/js/main.js"></script>
+</body>
+</html>

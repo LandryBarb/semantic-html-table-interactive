@@ -1,0 +1,41 @@
+// Import SCSS modules using the modern module system
+@use 'abstracts';
+@use 'base';
+@use 'layout';
+@use 'components';
+@use 'utilities';
+@use 'themes';
+
+// Additional global styles or overrides can be written here
+table {
+      border-collapse: collapse;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    th,
+    td {
+      border: 1px solid #555555;
+      padding: 0.5rem;
+    }
+
+    th {
+      background-color: #f2f2f2;
+      text-align: left;
+    }
+
+    caption {
+      caption-side: top;
+      font-weight: bold;
+      text-align: left;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Alternating row colors to aid visual scanning */
+    tr:nth-child(even) td {
+      background-color: #fafafa;
+    }
+
+    tr:nth-child(odd) td {
+      background-color: #ffffff;
+    }

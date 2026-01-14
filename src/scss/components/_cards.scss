@@ -1,0 +1,18 @@
+@use 'sass:map';
+@use '../abstracts' as abs;
+
+.card {
+  background-color: var(--color-surface);
+  border-radius: abs.$border-radius;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: abs.$spacing-unit * 2;
+  margin-bottom: abs.$spacing-unit * 2;
+
+  &__title {
+  font-size: map.get(abs.$font-sizes, h2);
+  margin-bottom: abs.$spacing-unit;
+  }
+  &__content {
+  font-size: map.get(abs.$font-sizes, base);
+  }
+}
